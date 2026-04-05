@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+figures/
+data/gaussian/cached_couplings.pkl
